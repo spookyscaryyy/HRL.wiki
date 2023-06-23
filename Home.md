@@ -1,5 +1,3 @@
-# HRL (name WIP)
+Welcome! This is the central wiki page for documenting the features and development of this game.
 
-Central Wiki page for documenting development and features
-
-[[Game States|Game States]]
+Use the side bar to find what you want.
