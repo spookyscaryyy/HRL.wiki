@@ -20,8 +20,11 @@ Lots of ways to get hurt, and the player will react to most of these somehow.
 #### Injured Head
 
 ## Sanity States
-These states are all related to your current [[Sanity|Sanity]], so only one can be active at once.
+These states are all related to your current [[sanity|Sanity]], so only one can be active at once.
 
 #### Calm
 #### Nervous
 #### Panic
+
+## Pain States
+These states are all related to you [[pain|Pain]] level, so only one can be active at once.
